@@ -1,4 +1,13 @@
 # Getting Started
+## Requirements
+To use Wii U Café SDK Deluxe, you will need
+- A Windows PC (10/11 for sure, older versions might work)
+- Unity for Wii U (Search for your own)
+- Café SDK
+- A Wii U
+- Coding skills to make a game
+- Enough space on your SSD/HDD (I think 20Gb free space is okay)
+
 ## Installation
 With a working Café SDK and Unity Wii U, you can setup Café SDK Deluxe. Download the latest release from GitHub (this tutorial cover v2.0.0-beta1 or newer)
 Then move inside your Unity 2017.1.2p3 project (or create one if you don't).

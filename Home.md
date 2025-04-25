@@ -8,4 +8,5 @@ On Retail/public units, Nintendo changed the key to the well known Common Key. M
 Café SDK Deluxe (short for Wii U Café SDK Deluxe) solve this issue by decrypting and repacking the game for retail hardware and also provide new ways to test, debug and build a Wii U Game. This process is called by me "Retail Masterisation"
 
 ## Getting Started
-To start making a Wii U Game, please wait a bit to let me time to finish the tutorial :)
+First, you will need a working installation of Café SDK and Unity For Wii U. Go check out [Make a Unity game for Wii U - GBATemp](https://gbatemp.net/threads/make-a-unity-game-for-wii-u.633391/page-7#post-10639435)
+Then, you can setup Café SDK Deluxe in your Unity Project

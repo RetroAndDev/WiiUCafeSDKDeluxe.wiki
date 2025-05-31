@@ -20,6 +20,9 @@ Library
 UnityPackageManager
 ```
 
+You just have one more thing to do, verify or create the mandatory environment variables. You will need `CAFE_ROOT` and `WIIU_COMMON_KEY`, normally `CAFE_ROOT` will be set by CafeSDK, if not, check your SDK Installation. 
+The `WIIU_COMMON_KEY` is set by you, create a new one and with value the Wii U Common Encryption Key, you can find it with Google
+
 Congrats, Wii U Café SDK Deluxe is ready to use !
 
 ## Setup a new project
